@@ -1,8 +1,8 @@
 {
-  "version": "0.3.6",
-  "notes": "\nBereich\nNeue Funktion\nExcel-Import\nGrößeres Fenster zur Spaltenzuordnung\nMitglieder\nMehrfachauswahl mit Strg/Umschalt, gemeinsames Löschen und Exportieren\nVorlagen\nEigener Reiter für personalisierte deutsche und russische Dokumente\nNavigation\nKompaktere Funktionsreiter, Einstellungen und Hilfe separat unten\nBriefsprache\nNeue Auswahl Beides\nVersandzentrum\nPDF-Anlagen für Deutsch, Russisch oder beide Sprachen\nVersandprotokoll\nSprachfassungen einzeln dokumentiert\n",
-  "url": "https://github.com/lukeschaaf7-jpg/jg-updates/releases/download/v0.3.6/JG-Update-v0.3.6.zip",
-  "sha256": "2a68bdb3c6e2ef348c25a45f93cb3d4c3f5467770423c6773a9ce905fae6293e",
-  "published_at": "2026-12-05T22:42:42.332718+00:00",
-  "signature": "rqVk+5Sfh5fh4RgTed4dUAfmaYTAUxywzZemQbZYzZQ50xgXWF9skfuMq+9uqQnDU+Hm2QSfSmMbMvKerOeRBQ=="
+  "version": "0.3.7",
+  "notes": "Neue Vorlagenfunktion; Dateispeicherungsfunktion",
+  "url": "https://github.com/lukeschaaf7-jpg/jg-updates/releases/download/v0.3.7/JG-Update-v0.3.7.zip",
+  "sha256": "f7f189a95629df4182ebde62cbb48f73dcbac32352477e734f31727c4ccee0d1",
+  "published_at": "2026-12-05T23:03:54.983771+00:00",
+  "signature": "h59vN3Z5ay2s0DKi+0JaxpG9DwMqmNgA6BsqNzagTIhXK2QLmdLW7M6XzPpSfm3PwbvfKUcqYnH6bJFlgyqiAA=="
 }
