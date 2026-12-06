@@ -1,8 +1,8 @@
 {
-  "version": "0.3.9",
+  "version": "0.3.10",
   "notes": "1. Aktualisiseung der Dateiablage\n2. Symbol-Fix\n3. Oberflächenaktualisierung",
-  "url": "https://github.com/lukeschaaf7-jpg/jg-updates/releases/download/v0.3.9/JG-Update-v0.3.9.zip",
-  "sha256": "5aecd0e3497367741b71aea579a63b3e5c77e246f7905f29ff771c67aebddb52",
-  "published_at": "2026-12-06T13:19:21.805795+00:00",
-  "signature": "gWvb6DWEipLnw3WaJwMQ/2ZOQGyHVfSSu3C08VwBzothjckY7Bref/dTqFOYXp8l2IB16z8hHwU8BfhnDbgdDw=="
+  "url": "https://github.com/lukeschaaf7-jpg/jg-updates/releases/download/v0.3.10/JG-Update-v0.3.10.zip",
+  "sha256": "bd3fdc745e8a8b35e2a29d6f026696d6a168a259e097adde8d875b36de5d4359",
+  "published_at": "2026-12-06T13:34:53.857507+00:00",
+  "signature": "IjlCMrR7sUGg7poiu/qRKxog1aKao8Sr8bL6OgtzpHrrTfVIcLfxTYhDXQlyw4iTzL8MPE5AkHBq3vLZkj12DQ=="
 }
